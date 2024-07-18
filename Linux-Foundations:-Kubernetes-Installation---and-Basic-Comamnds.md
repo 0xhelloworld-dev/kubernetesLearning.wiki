@@ -1,3 +1,4 @@
+### Restarting kubernetes after resetting host OS 
 After Ubuntu Reboot:
 * swapoff -a 
 * sudo systemctl start kubelet
@@ -49,7 +50,7 @@ After Ubuntu Reboot:
 
 
 
-kubectl
+### kubectl basic commands
 * kubectl get node
 * kubectl describe node <nodeName>
 * kubectl describe node 
@@ -65,6 +66,7 @@ kubectl
 * kubectl get deployment <deploymentName> -o yaml
     * get deployment in yaml
 
+### Deploying and managing applicaiton 
 deploy nginx webserver:
 * kubectl create deployment nginx —image=nginx
 * kubectl get deployment nginx -o yaml > first.yaml
