@@ -1,6 +1,9 @@
 ### Restarting kubernetes after resetting host OS 
 After Ubuntu Reboot:
-* swapoff -a 
+1. sudo swapoff -a 
+2. sudo systemctl status kubelet
+    * should be able to repeat this until the service comes alive after runnign swapoff -a
+3. kubectl get pods -A
 * sudo systemctl start kubelet
 * troubleshooting:
     * sudo journalctl -u kubelet -f 
